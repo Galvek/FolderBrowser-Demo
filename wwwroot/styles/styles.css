@@ -1,0 +1,23 @@
+﻿body {
+
+}
+
+table {
+    width: 90%;
+    border: 1px solid black;
+}
+
+th {
+    width: 30%;
+    border: 1px solid black;
+}
+
+td {
+    width: 30%;
+    border: 1px solid black;
+}
+
+.searchBar {
+    padding: 2px;
+    margin: 5px;
+}
